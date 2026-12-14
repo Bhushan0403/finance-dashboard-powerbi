@@ -5,7 +5,7 @@ An end-to-end Power BI report that shows a corporate bank's **profitability, mar
 ![Profitability page](screenshots/page1_profitability.png)
 
 ## Live report
-[Open the published report](ADD-YOUR-POWER-BI-LINK-HERE)
+[Open the published report](https://app.powerbi.com/view?r=eyJrIjoiN2EyMDUwYzQtNTc4My00N2QxLWEyNmEtNmQ3YTYyZWUxMWRmIiwidCI6ImViOTFmNTI1LTBjZjgtNDk2MC1iNjY3LWM4MzYwYzQ2ZmRhYyJ9&pageName=90cb1f3a5d180bed701a)
 
 ## Business problem
 The bank had the data, but profit, funding cost, margins, overdue loans and provisions sat in separate views. Management could not see:
@@ -79,4 +79,4 @@ The dataset is fictional and used for learning and portfolio purposes only.
 
 ## Author
 **Bhushan Wanjale** - Data Analyst
-[LinkedIn](ADD-YOUR-LINKEDIN-URL) | [GitHub](https://github.com/Bhushan0403)
+[LinkedIn](https://www.linkedin.com/in/bhushan-wanjale) | [GitHub](https://github.com/Bhushan0403)
