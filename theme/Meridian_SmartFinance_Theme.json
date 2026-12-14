@@ -1,0 +1,549 @@
+{
+  "name": "Meridian SmartFinance Light",
+  "dataColors": [
+    "#FF7A45",
+    "#1B2A78",
+    "#BFC4D6",
+    "#1FA971",
+    "#E5484D",
+    "#F5A524",
+    "#12A594",
+    "#8A90A0"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2430",
+  "tableAccent": "#FF7A45",
+  "foregroundNeutralSecondary": "#8A90A0",
+  "foregroundNeutralTertiary": "#B4B9C6",
+  "backgroundLight": "#F7F8FA",
+  "backgroundNeutral": "#ECEEF2",
+  "secondaryBackground": "#F4F5F7",
+  "hyperlink": "#1B2A78",
+  "visitedHyperlink": "#8A90A0",
+  "good": "#1FA971",
+  "neutral": "#F5A524",
+  "bad": "#E5484D",
+  "maximum": "#FF7A45",
+  "center": "#FFD2BC",
+  "minimum": "#FFF1EA",
+  "null": "#BFC4D6",
+  "textClasses": {
+    "callout": {
+      "fontSize": 40,
+      "fontFace": "Poppins SemiBold",
+      "color": "#1F2430"
+    },
+    "largeTitle": {
+      "fontSize": 24,
+      "fontFace": "Poppins SemiBold",
+      "color": "#1F2430"
+    },
+    "title": {
+      "fontSize": 16,
+      "fontFace": "Poppins SemiBold",
+      "color": "#1F2430"
+    },
+    "header": {
+      "fontSize": 14,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    },
+    "label": {
+      "fontSize": 12,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    },
+    "smallLabel": {
+      "fontSize": 11,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    },
+    "largeLabel": {
+      "fontSize": 14,
+      "fontFace": "Poppins",
+      "color": "#1F2430"
+    },
+    "boldLabel": {
+      "fontSize": 12,
+      "fontFace": "Poppins SemiBold",
+      "color": "#1F2430"
+    },
+    "semiboldLabel": {
+      "fontSize": 12,
+      "fontFace": "Poppins SemiBold",
+      "color": "#1F2430"
+    },
+    "lightLabel": {
+      "fontSize": 12,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    },
+    "largeLightLabel": {
+      "fontSize": 14,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    },
+    "smallLightLabel": {
+      "fontSize": 11,
+      "fontFace": "Poppins",
+      "color": "#8A90A0"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "*": [
+          {
+            "fontFamily": "Poppins",
+            "wordWrap": true
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "padding": [
+          {
+            "top": 8,
+            "bottom": 8,
+            "left": 8,
+            "right": 8
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F5F7"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F5F7"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            },
+            "fontSize": 40,
+            "fontFamily": "Poppins SemiBold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            },
+            "fontSize": 14,
+            "fontFamily": "Poppins"
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontSize": 40,
+            "fontFamily": "Poppins SemiBold",
+            "color": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            }
+          }
+        ],
+        "label": [
+          {
+            "fontSize": 14,
+            "fontFamily": "Poppins",
+            "color": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "show": false
+          }
+        ],
+        "items": [
+          {
+            "fontFamily": "Poppins",
+            "textSize": 16,
+            "fontColor": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "outline": "None"
+          }
+        ],
+        "selection": [
+          {
+            "singleSelect": true
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 14,
+            "fontColor": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "outline": "BottomOnly",
+            "outlineColor": {
+              "solid": {
+                "color": "#ECEEF2"
+              }
+            }
+          }
+        ],
+        "values": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 14,
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "outline": "BottomOnly",
+            "outlineColor": {
+              "solid": {
+                "color": "#F1F2F6"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#F1F2F6"
+              }
+            },
+            "rowPadding": 8
+          }
+        ],
+        "total": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 14,
+            "fontColor": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 14,
+            "fontColor": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "values": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 14,
+            "fontColorPrimary": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            },
+            "backColorPrimary": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#F1F2F6"
+              }
+            },
+            "rowPadding": 8
+          }
+        ],
+        "subTotals": [
+          {
+            "rowSubtotals": false,
+            "columnSubtotals": false
+          }
+        ],
+        "total": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "lineClusteredColumnComboChart": {
+      "*": {
+        "legend": [
+          {
+            "show": true,
+            "position": "Top",
+            "fontFamily": "Poppins",
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            },
+            "axisLineColor": {
+              "solid": {
+                "color": "#ECEEF2"
+              }
+            },
+            "showAxisTitle": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "showAxisTitle": false
+          }
+        ],
+        "zoom": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "areaChart": {
+      "*": {
+        "legend": [
+          {
+            "show": false
+          }
+        ],
+        "categoryAxis": [
+          {
+            "show": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "waterfallChart": {
+      "*": {
+        "legend": [
+          {
+            "show": false
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontFamily": "Poppins",
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#8A90A0"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false
+          }
+        ],
+        "sentimentColors": [
+          {
+            "increaseFill": {
+              "solid": {
+                "color": "#FF7A45"
+              }
+            },
+            "decreaseFill": {
+              "solid": {
+                "color": "#BFC4D6"
+              }
+            },
+            "totalFill": {
+              "solid": {
+                "color": "#1B2A78"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "gauge": {
+      "*": {
+        "labels": [
+          {
+            "show": false
+          }
+        ],
+        "dataPoint": [
+          {
+            "fill": {
+              "solid": {
+                "color": "#FF7A45"
+              }
+            }
+          }
+        ],
+        "calloutValue": [
+          {
+            "fontFamily": "Poppins SemiBold",
+            "fontSize": 24,
+            "color": {
+              "solid": {
+                "color": "#1F2430"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "image": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "shape": {
+      "*": {
+        "outline": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
