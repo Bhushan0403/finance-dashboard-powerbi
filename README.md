@@ -2,7 +2,7 @@
 
 An end-to-end Power BI report that shows a corporate bank's **profitability, margins, funding cost, loan exposure and credit risk** in one place. It answers a question the bank's separate reports could not: *why did profit and margins change, and where is credit stress building?*
 
-![Profitability page](screenshots/page1_profitability.png)
+![Home page](screenshots/home_intro.png)
 
 ## Live report
 [Open the published report](https://app.powerbi.com/view?r=eyJrIjoiN2EyMDUwYzQtNTc4My00N2QxLWEyNmEtNmQ3YTYyZWUxMWRmIiwidCI6ImViOTFmNTI1LTBjZjgtNDk2MC1iNjY3LWM4MzYwYzQ2ZmRhYyJ9&pageName=90cb1f3a5d180bed701a)
@@ -30,12 +30,22 @@ The bank had the data, but profit, funding cost, margins, overdue loans and prov
 - Credit stress peaked in **October** (overdue principal about 252.9M); high-risk exposure is about 3.73bn of the loan book.
 
 ## Report pages
-1. **Profitability** - KPI cards with previous-month benchmarks, margin gauges, trend charts, profitability bridge and exposure panels.
-2. **Facility Detail** - facility-level table with risk grade, days past due, overdue principal and facility limit.
-3. **Client Summary** - client-level table grouped by industry with net profit, margin, provisions and high-risk share.
+The report opens on an animated **Home** page with an "Explore Financial Report" button, followed by three analysis pages.
 
-![Facility detail](screenshots/page2_facility_detail.png)
-![Client summary](screenshots/page3_client_summary.png)
+### 1. Profitability
+KPI cards with previous-month benchmarks, margin gauges, income and expense trends, the profitability bridge and the loan and risk exposure panels.
+
+![Profitability page](screenshots/page1_profitability.png)
+
+### 2. Facility Detail
+Facility-level table with risk grade, days past due, overdue principal and facility limit, sorted so the riskiest facilities show first.
+
+![Facility Detail page](screenshots/page2_facility_detail.png)
+
+### 3. Client Summary
+Client-level table grouped by industry with net profit, margin, provisions and high-risk share.
+
+![Client Summary page](screenshots/page3_client_summary.png)
 
 ## Key technical features
 - **Calculation group** (Normal, MTD, QTD, Rolling 3M) so one scenario slicer changes every measure.
